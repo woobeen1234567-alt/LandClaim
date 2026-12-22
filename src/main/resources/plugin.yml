@@ -1,0 +1,5 @@
+name: LandClaim
+version: 1.0.0
+main: kr.landclaim.LandClaim
+api-version: "26.4"
+description: 부동산(땅 구매) 플러그인
